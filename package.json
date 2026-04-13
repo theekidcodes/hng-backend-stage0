@@ -1,0 +1,26 @@
+{
+  "name": "hng-backend-stage0",
+  "version": "1.0.0",
+  "description": "HNG Internship Backend Stage 0 - Genderize API Integration",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "hng",
+    "backend",
+    "api",
+    "genderize"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
